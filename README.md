@@ -32,6 +32,7 @@ flowchart LR
 
 | Project | What it does | Why it matters |
 |---|---|---|
+| 🛑 [**OnceGuard**](https://github.com/Karanchhunchha/onceguard-agent) | Fault injection + intent ledger + reconcile-before-retry guard: proves an agent never double-charges/sends/deploys when a tool ack is lost; backend-state grading, MCP fault proxy, ddmin shrinker | The exactly-once layer agent frameworks don't ship |
 | 🧪 [**AgentEval Harness**](https://github.com/Karanchhunchha/agent-eval-harness) | Evaluation + regression gating for agents/LLM apps: scorers, tool-call checks, cost/latency budgets, HTML reports | Ship agent changes only when the gate passes |
 | 📚 [**CiteGuard RAG**](https://github.com/Karanchhunchha/citeguard-rag) | Offline hybrid retrieval (BM25 + vectors + RRF) with citation verification & faithfulness metrics | Answers that prove where they came from |
 | 🛡️ [**PromptShield**](https://github.com/Karanchhunchha/promptshield) | LLM firewall: prompt-injection detection, PII/secret redaction, policy engine, OWASP LLM mapping | Defense-in-depth for agents & RAG |
@@ -60,8 +61,8 @@ flowchart LR
 
 ## 📌 Currently
 
-- 🎓 Semester 7 exams + CUET PG (CS) preparation
-- 🔭 Building evaluated, secure agent systems — and explaining them clearly (definition → project example → tool)
+- 🎓 Semester 7 exams
+- 🔭 Building **OnceGuard** — exactly-once side-effect safety for AI agents — and explaining systems clearly (definition → project example → tool)
 - 💼 Open to **paid, remote AI/ML internships** (certificate required) — AI Engineer roles first
 
 ---
