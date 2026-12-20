@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Karan Chhunchha
 
-### Aspiring AI Engineer — Agents · RAG · MCP · Harness Engineering · AI Security
+### AI Systems Builder — Agents · RAG · MCP · Harness Engineering · AI Security
 
-*I build AI systems that are evaluated, cited, guarded and monitored — not just demoed.*
+*I build agents that don't double-charge, RAG that shows its receipts, and harnesses that catch failures before users do.*
 
 [![Website](https://img.shields.io/badge/karanchhunchha.in-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://karanchhunchha.in)
 [![Blog](https://img.shields.io/badge/The_Dev_Harness-Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://thedevharness.blogspot.com)
@@ -17,7 +17,7 @@
 
 ## 🧭 What I do
 
-M.Sc. (CA & IT) student at HNGU (Semester 7 / PG-1) learning AI engineering in public. My rule for every project: **problem → data → failure modes → evaluation → tool last.** If it isn't tested and measured, it isn't done.
+Builder, breaker, measurer. I ship AI tooling in public and break it on purpose before production does. My rule for every project: **problem → data → failure modes → evaluation → tool last.** If it isn't tested and measured, it isn't done.
 
 ```mermaid
 flowchart LR
@@ -44,7 +44,7 @@ flowchart LR
 
 - **MathWorks Excellence in Innovation** — [FOMC AI Analyzer](https://github.com/Karanchhunchha/fomc-ai-analyzer) (certificate + award) · [Speech Background Noise Suppression #193](https://github.com/Karanchhunchha/Speech-Background-Noise-Suppression-with-Deep-Learning) · [SentinelCrypto #239](https://github.com/Karanchhunchha/Sentiment-Analysis-in-Cryptocurrency-Trading)
 - **AI evaluation** — [Coding Task Factory](https://github.com/Karanchhunchha/coding-task-factory): verified fail-before/pass-after task generation
-- **Writing** — [The Dev Harness](https://thedevharness.blogspot.com): one research-backed AI post every weekday, student-first
+- **Writing** — [The Dev Harness](https://thedevharness.blogspot.com): one research-backed AI post every weekday, builder-first
 
 ## 🛠️ Stack
 
@@ -61,9 +61,8 @@ flowchart LR
 
 ## 📌 Currently
 
-- 🎓 Semester 7 exams
 - 🔭 Building **OnceGuard** — exactly-once side-effect safety for AI agents — and explaining systems clearly (definition → project example → tool)
-- 💼 Open to **paid, remote AI/ML internships** (certificate required) — AI Engineer roles first
+- 💼 Open to **paid, remote AI/ML internships** — AI Engineer roles first
 
 ---
 
